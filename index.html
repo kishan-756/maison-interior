@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maison Studio — Interior Design</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-text">
+      <span>M</span><span>A</span><span>I</span><span>S</span><span>O</span><span>N</span>
+    </div>
+    <div class="loader-line"></div>
+  </div>
+
+  <!-- NAV -->
+  <header class="header" id="header">
+    <a href="#" class="brand">Maison<em>Studio</em></a>
+    <button class="menu-btn" id="menu-btn" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- FULLSCREEN MENU -->
+  <nav class="fullscreen-nav" id="fullscreen-nav">
+    <ul class="nav-list">
+      <li><a href="#work" class="nav-link" data-close>Work</a></li>
+      <li><a href="#about" class="nav-link" data-close>About</a></li>
+      <li><a href="#services" class="nav-link" data-close>Services</a></li>
+      <li><a href="#process" class="nav-link" data-close>Process</a></li>
+      <li><a href="#contact" class="nav-link" data-close>Contact</a></li>
+    </ul>
+    <div class="nav-footer">
+      <p>hello@maisonstudio.com</p>
+      <p>+1 (212) 555-0190</p>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-img hero-img-1"></div>
+      <div class="hero-img hero-img-2"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Luxury Interiors · Est. 2012</p>
+      <h1 class="hero-title">
+        <span class="line reveal">Spaces that</span>
+        <span class="line reveal italic">tell your story</span>
+      </h1>
+      <p class="hero-sub reveal">We design interiors that are deeply personal, timelessly crafted, and meticulously detailed for discerning clients worldwide.</p>
+      <a href="#work" class="hero-cta reveal">View our work
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+    <div class="hero-counter">
+      <span id="hero-count">01</span>
+      <div class="counter-line"><div class="counter-fill" id="counter-fill"></div></div>
+      <span>02</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-inner" id="marquee">
+        <span>Residential Design</span><em>✦</em>
+        <span>Commercial Interiors</span><em>✦</em>
+        <span>Space Planning</span><em>✦</em>
+        <span>Furniture Curation</span><em>✦</em>
+        <span>Lighting Design</span><em>✦</em>
+        <span>Art Consulting</span><em>✦</em>
+        <span>Residential Design</span><em>✦</em>
+        <span>Commercial Interiors</span><em>✦</em>
+        <span>Space Planning</span><em>✦</em>
+        <span>Furniture Curation</span><em>✦</em>
+        <span>Lighting Design</span><em>✦</em>
+        <span>Art Consulting</span><em>✦</em>
+      </div>
+    </div>
+  </div>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2 class="section-title reveal">Selected Work</h2>
+    </div>
+    <div class="projects-grid">
+      <article class="project project--large reveal" data-category="Residential">
+        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1600210492493-0946911123ea?w=900&q=80')"></div>
+        <div class="project-info">
+          <span class="project-cat">Residential · New York</span>
+          <h3>The Park Avenue Penthouse</h3>
+          <a href="#" class="project-link">View project →</a>
+        </div>
+      </article>
+      <article class="project reveal" data-category="Commercial">
+        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700&q=80')"></div>
+        <div class="project-info">
+          <span class="project-cat">Commercial · London</span>
+          <h3>The Soho Members Club</h3>
+          <a href="#" class="project-link">View project →</a>
+        </div>
+      </article>
+      <article class="project reveal" data-category="Residential">
+        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700&q=80')"></div>
+        <div class="project-info">
+          <span class="project-cat">Residential · Paris</span>
+          <h3>Marais Apartment Renovation</h3>
+          <a href="#" class="project-link">View project →</a>
+        </div>
+      </article>
+      <article class="project project--wide reveal" data-category="Hospitality">
+        <div class="project-img" style="background-image: url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=80')"></div>
+        <div class="project-info">
+          <span class="project-cat">Hospitality · Dubai</span>
+          <h3>Burj Al Salam Hotel Suites</h3>
+          <a href="#" class="project-link">View project →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-text">
+      <span class="section-num">02</span>
+      <h2 class="section-title reveal">A studio built on the belief that<em> great design is invisible.</em></h2>
+      <p class="reveal">Founded by Isabelle Moreau in 2012, Maison Studio has grown into a globally recognised interior design practice known for its refined sensibility and deep commitment to craft.</p>
+      <p class="reveal">We work across residential, commercial, and hospitality sectors — always with the same founding principle: every detail matters, every space has a story.</p>
+      <div class="about-stats reveal">
+        <div class="about-stat">
+          <span class="stat-num">130+</span>
+          <span class="stat-label">Projects completed</span>
+        </div>
+        <div class="about-stat">
+          <span class="stat-num">18</span>
+          <span class="stat-label">Countries</span>
+        </div>
+        <div class="about-stat">
+          <span class="stat-num">12</span>
+          <span class="stat-label">Design awards</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-image reveal">
+      <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?w=700&q=80" alt="Studio workspace" />
+      <div class="about-img-caption">Isabelle Moreau, Founder & Creative Director</div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title reveal">What We Do</h2>
+    </div>
+    <div class="services-list">
+      <div class="service reveal" data-index="01">
+        <div class="service-top">
+          <span class="service-num">01</span>
+          <h3>Full Interior Design</h3>
+          <span class="service-arrow">↗</span>
+        </div>
+        <p>End-to-end design from concept development through to final installation. Furniture, finishes, lighting, art — entirely handled.</p>
+      </div>
+      <div class="service reveal" data-index="02">
+        <div class="service-top">
+          <span class="service-num">02</span>
+          <h3>Space Planning & Architecture</h3>
+          <span class="service-arrow">↗</span>
+        </div>
+        <p>We collaborate with architects to shape the bones of your space before anything is built — maximising flow, light, and proportion.</p>
+      </div>
+      <div class="service reveal" data-index="03">
+        <div class="service-top">
+          <span class="service-num">03</span>
+          <h3>Furniture & Art Curation</h3>
+          <span class="service-arrow">↗</span>
+        </div>
+        <p>Bespoke pieces, vintage finds, and emerging artists curated to create interiors that feel collected over time, not assembled at once.</p>
+      </div>
+      <div class="service reveal" data-index="04">
+        <div class="service-top">
+          <span class="service-num">04</span>
+          <h3>Design Consultation</h3>
+          <span class="service-arrow">↗</span>
+        </div>
+        <p>A focused session for clients who want expert guidance — colour palettes, furniture sourcing, or a second opinion on an existing project.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title reveal">Our Process</h2>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="step-number">01</div>
+        <div class="step-content">
+          <h3>Discovery</h3>
+          <p>We start with a deep conversation about how you live, what you love, and what you dream your space could become.</p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-number">02</div>
+        <div class="step-content">
+          <h3>Concept</h3>
+          <p>A mood board, spatial drawings, and material samples come together into a cohesive vision for your review and refinement.</p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-number">03</div>
+        <div class="step-content">
+          <h3>Design Development</h3>
+          <p>Technical drawings, 3D visualisations, and detailed specifications are produced, ready for procurement and construction.</p>
+        </div>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-number">04</div>
+        <div class="step-content">
+          <h3>Installation</h3>
+          <p>We manage every delivery and trade, styling each room to perfection so your reveal is exactly as we imagined together.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="testimonial-section">
+    <div class="testimonial-inner">
+      <div class="testimonial-quotes" id="testimonial-quotes">
+        <blockquote class="testimonial active">
+          <p>"Maison Studio didn't just design our home — they understood our family completely. Every room feels like it was always meant to be this way."</p>
+          <cite>— Alexandra Chen, New York</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"Working with Isabelle and her team was the best decision we made. The attention to detail is extraordinary. Our hotel suites have received universal praise."</p>
+          <cite>— James Whitfield, CEO — The Whitfield Group</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"I've worked with many designers. Maison Studio is in a different league. They bring both vision and flawless execution."</p>
+          <cite>— Marie-Claire Dubois, Paris</cite>
+        </blockquote>
+      </div>
+      <div class="testimonial-dots" id="testimonial-dots">
+        <button class="dot active" data-index="0"></button>
+        <button class="dot" data-index="1"></button>
+        <button class="dot" data-index="2"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2 class="section-title reveal">Begin Your Project</h2>
+    </div>
+    <div class="contact-inner">
+      <div class="contact-text reveal">
+        <p>We take on a limited number of projects each year to ensure each one receives our full attention. If you're considering a project, we'd love to hear from you.</p>
+        <div class="contact-details">
+          <div>
+            <span class="contact-label">Email</span>
+            <a href="mailto:hello@maisonstudio.com">hello@maisonstudio.com</a>
+          </div>
+          <div>
+            <span class="contact-label">Phone</span>
+            <a href="tel:+12125550190">+1 (212) 555-0190</a>
+          </div>
+          <div>
+            <span class="contact-label">Studio</span>
+            <p>141 Greene Street, New York, NY 10012</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="project">Project Type</label>
+          <select id="project" name="project">
+            <option value="">Select a service</option>
+            <option>Full Interior Design</option>
+            <option>Space Planning</option>
+            <option>Furniture Curation</option>
+            <option>Design Consultation</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell us about your project</label>
+          <textarea id="message" name="message" rows="5" placeholder="Location, scope, timeline, budget range..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send Enquiry
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="form-success" id="form-success">Thank you. We'll be in touch within 48 hours.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <a href="#" class="brand brand--lg">Maison<em>Studio</em></a>
+      <p>Interior Design · Est. 2012 · New York</p>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Maison Studio. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
